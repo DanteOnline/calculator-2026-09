@@ -1,5 +1,5 @@
 """division"""
 
 def division(a, b):
-    """function for division"""
+    """Функция деления для калькулятора"""
     return a / b
