@@ -1,5 +1,5 @@
-"""sum"""
+"""Сервис для расчета суммы"""
 
 def sum(a, b):
-    """function for summation"""
+    """Расчет суммы"""
     return a + b
